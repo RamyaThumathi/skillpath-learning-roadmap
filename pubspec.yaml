@@ -1,0 +1,76 @@
+name: learning
+description: "A SkillPath Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Localization
+  flutter_localizations:
+    sdk: flutter
+
+  intl: ^0.20.2
+
+  # HTTP API
+  http: ^1.1.2
+
+  # Open URLs / YouTube
+  url_launcher: ^6.2.5
+
+  # Local storage
+  shared_preferences: ^2.2.2
+
+  # State management
+  provider: ^6.1.2
+
+  # Animations
+  animations: ^2.0.11
+
+  # Fonts
+  google_fonts: ^6.1.0
+
+  # Icons
+  flutter_vector_icons: ^2.0.0
+
+  # Lottie animations
+  lottie: ^3.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+  # App icon generator
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/fonts/
+
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700
+
+# App icon configuration
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/icons/app_icon.png"

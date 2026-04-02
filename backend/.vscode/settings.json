@@ -1,0 +1,19 @@
+{
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "java.compile.nullAnalysis.mode": "automatic",
+    "java.configuration.runtimes": [
+        {
+            "name": "JavaSE-17",
+            "path": "C:/Program Files/Eclipse Adoptium/jdk-17.0.17.10-hotspot",
+            "default": true
+        }
+    ],
+    "spring-boot.ls.java.home": "C:/Program Files/Eclipse Adoptium/jdk-17.0.17.10-hotspot",
+    "maven.executable.path": "mvn",
+    "files.exclude": {
+        "**/.classpath": true,
+        "**/.project": true,
+        "**/.settings": true,
+        "**/.factorypath": true
+    }
+}

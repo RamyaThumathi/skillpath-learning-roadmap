@@ -1,0 +1,24 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot - SkillPathApplication",
+            "request": "launch",
+            "mainClass": "com.skillpath.SkillPathApplication",
+            "projectName": "skillpath-backend",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot - SkillPathApplication (Debug)",
+            "request": "launch",
+            "mainClass": "com.skillpath.SkillPathApplication",
+            "projectName": "skillpath-backend",
+            "args": "",
+            "vmArgs": "-Dspring.profiles.active=dev"
+        }
+    ]
+}
+

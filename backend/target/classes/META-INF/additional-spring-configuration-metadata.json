@@ -1,0 +1,24 @@
+{
+    "properties": [
+        {
+            "name": "jwt.secret",
+            "type": "java.lang.String",
+            "description": "Secret key used for JWT signing and verification"
+        },
+        {
+            "name": "jwt.expiration",
+            "type": "java.lang.Long",
+            "description": "JWT expiration time in milliseconds"
+        },
+        {
+            "name": "otp.expiration",
+            "type": "java.lang.Long",
+            "description": "OTP validity duration in milliseconds"
+        },
+        {
+            "name": "otp.length",
+            "type": "java.lang.Integer",
+            "description": "Length of OTP generated"
+        }
+    ]
+}
